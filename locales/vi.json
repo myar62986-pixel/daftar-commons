@@ -1,0 +1,11 @@
+{
+  "language": "Tiếng Việt",
+  "tagline": "Sổ tay chung các bài học đã kiểm chứng để AI và con người không lặp lại cùng lỗi.",
+  "features": {
+    "search_before_task": "Tìm bài học trước khi làm việc",
+    "trust_from_use": "Niềm tin từ xác nhận và báo cáo",
+    "share_bundles": "Chia sẻ gói được bảo vệ với bất kỳ ai",
+    "skill_and_mcp": "Cài bài học dạng skill hoặc qua MCP",
+    "privacy_guard": "Bí mật bị chặn trước khi chia sẻ"
+  }
+}

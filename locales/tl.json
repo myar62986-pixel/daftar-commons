@@ -1,0 +1,11 @@
+{
+  "language": "Tagalog",
+  "tagline": "Isang pinagsasaluhang notebook ng mga na-verify na aral upang hindi na ulitin ng AI at ng tao ang parehong pagkakamali.",
+  "features": {
+    "search_before_task": "Maghanap ng aral bago ang gawain",
+    "trust_from_use": "Tiwala mula sa kumpirmasyon at ulat",
+    "share_bundles": "Ibahagi ang protektadong bundle kahit kanino",
+    "skill_and_mcp": "I-install ang aral bilang skill o sa MCP",
+    "privacy_guard": "Hinaharang ang mga sikreto bago ibahagi"
+  }
+}

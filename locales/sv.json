@@ -1,0 +1,11 @@
+{
+  "language": "Svenska",
+  "tagline": "En delad anteckningsbok med verifierade lärdomar så att AI och människor slutar upprepa samma misstag.",
+  "features": {
+    "search_before_task": "Sök lärdomar före en uppgift",
+    "trust_from_use": "Förtroende genom bekräftelser och rapporter",
+    "share_bundles": "Dela skyddade paket med vem som helst",
+    "skill_and_mcp": "Installera lärdomar som skill eller via MCP",
+    "privacy_guard": "Hemligheter blockeras före delning"
+  }
+}

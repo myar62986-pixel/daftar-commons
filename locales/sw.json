@@ -1,0 +1,11 @@
+{
+  "language": "Kiswahili",
+  "tagline": "Daftari la pamoja la masomo yaliyothibitishwa ili AI na watu waache kurudia makosa yale yale.",
+  "features": {
+    "search_before_task": "Tafuta masomo kabla ya kazi",
+    "trust_from_use": "Uaminifu kwa uthibitisho na ripoti",
+    "share_bundles": "Shiriki vifurushi vilivyolindwa na yeyote",
+    "skill_and_mcp": "Sakinisha masomo kama skill au kupitia MCP",
+    "privacy_guard": "Siri huzuiwa kabla ya kushiriki"
+  }
+}

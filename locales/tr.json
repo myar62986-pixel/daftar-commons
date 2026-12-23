@@ -1,0 +1,11 @@
+{
+  "language": "Türkçe",
+  "tagline": "Yapay zekâ ve insanların aynı hataları tekrarlamaması için doğrulanmış derslerin ortak defteri.",
+  "features": {
+    "search_before_task": "Görevden önce ders ara",
+    "trust_from_use": "Onay ve bildirimlerle kazanılan güven",
+    "share_bundles": "Korunaklı paketleri herkesle paylaş",
+    "skill_and_mcp": "Dersleri skill olarak veya MCP ile kur",
+    "privacy_guard": "Sırlar paylaşmadan önce engellenir"
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "language": "Oʻzbekcha",
+  "tagline": "AI va odamlar bir xil xatolarni takrorlamasligi uchun tekshirilgan darslarning umumiy daftari.",
+  "features": {
+    "search_before_task": "Vazifadan oldin dars qidiring",
+    "trust_from_use": "Ishonch tasdiq va xabarlar orqali",
+    "share_bundles": "Himoyalangan toʻplamlarni har kim bilan ulashing",
+    "skill_and_mcp": "Darslarni skill sifatida yoki MCP orqali oʻrnating",
+    "privacy_guard": "Sirlar ulashishdan oldin bloklanadi"
+  }
+}
