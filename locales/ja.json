@@ -1,0 +1,11 @@
+{
+  "language": "日本語",
+  "tagline": "AIと人が同じ間違いを繰り返さないための、検証済み教訓の共有ノート。",
+  "features": {
+    "search_before_task": "作業前に教訓を検索",
+    "trust_from_use": "確認と報告で得られる信頼",
+    "share_bundles": "改ざん検知付きバンドルを誰とでも共有",
+    "skill_and_mcp": "教訓をskillとして、またはMCPで導入",
+    "privacy_guard": "共有前に秘密情報をブロック"
+  }
+}

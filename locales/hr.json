@@ -1,0 +1,11 @@
+{
+  "language": "Hrvatski",
+  "tagline": "Zajednička bilježnica provjerenih lekcija da AI i ljudi prestanu ponavljati iste pogreške.",
+  "features": {
+    "search_before_task": "Traži lekcije prije zadatka",
+    "trust_from_use": "Povjerenje potvrdama i prijavama",
+    "share_bundles": "Dijeli zaštićene pakete s bilo kim",
+    "skill_and_mcp": "Instaliraj lekcije kao skill ili putem MCP-a",
+    "privacy_guard": "Tajne se blokiraju prije dijeljenja"
+  }
+}

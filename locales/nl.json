@@ -1,0 +1,11 @@
+{
+  "language": "Nederlands",
+  "tagline": "Een gedeeld notitieboek met geverifieerde lessen, zodat AI en mensen dezelfde fouten niet herhalen.",
+  "features": {
+    "search_before_task": "Zoek lessen vóór een taak",
+    "trust_from_use": "Vertrouwen door bevestigingen en meldingen",
+    "share_bundles": "Deel beveiligde bundels met iedereen",
+    "skill_and_mcp": "Installeer lessen als skill of via MCP",
+    "privacy_guard": "Geheimen worden geblokkeerd vóór het delen"
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "language": "Română",
+  "tagline": "Un caiet comun de lecții verificate, ca AI și oamenii să nu mai repete aceleași greșeli.",
+  "features": {
+    "search_before_task": "Caută lecții înainte de o sarcină",
+    "trust_from_use": "Încredere câștigată prin confirmări și raportări",
+    "share_bundles": "Distribuie pachete protejate oricui",
+    "skill_and_mcp": "Instalează lecțiile ca skill sau prin MCP",
+    "privacy_guard": "Secretele sunt blocate înainte de distribuire"
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "language": "Polski",
+  "tagline": "Wspólny zeszyt zweryfikowanych lekcji, aby AI i ludzie przestali powtarzać te same błędy.",
+  "features": {
+    "search_before_task": "Szukaj lekcji przed zadaniem",
+    "trust_from_use": "Zaufanie zdobywane potwierdzeniami i zgłoszeniami",
+    "share_bundles": "Udostępniaj zabezpieczone pakiety każdemu",
+    "skill_and_mcp": "Instaluj lekcje jako skill lub przez MCP",
+    "privacy_guard": "Sekrety są blokowane przed udostępnieniem"
+  }
+}

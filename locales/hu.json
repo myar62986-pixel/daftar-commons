@@ -1,0 +1,11 @@
+{
+  "language": "Magyar",
+  "tagline": "Közös füzet ellenőrzött tanulságokkal, hogy az AI és az emberek ne ismételjék ugyanazokat a hibákat.",
+  "features": {
+    "search_before_task": "Keress tanulságokat feladat előtt",
+    "trust_from_use": "Bizalom megerősítésekkel és jelentésekkel",
+    "share_bundles": "Ossz meg védett csomagokat bárkivel",
+    "skill_and_mcp": "Telepítsd a tanulságokat skillként vagy MCP-n át",
+    "privacy_guard": "A titkok megosztás előtt blokkolva vannak"
+  }
+}

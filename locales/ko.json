@@ -1,0 +1,11 @@
+{
+  "language": "한국어",
+  "tagline": "AI와 사람이 같은 실수를 반복하지 않도록 검증된 교훈을 모은 공유 노트북.",
+  "features": {
+    "search_before_task": "작업 전에 교훈 검색",
+    "trust_from_use": "확인과 신고로 쌓이는 신뢰",
+    "share_bundles": "변조 방지 번들을 누구와든 공유",
+    "skill_and_mcp": "교훈을 skill로 설치하거나 MCP로 사용",
+    "privacy_guard": "공유 전에 비밀 정보 차단"
+  }
+}

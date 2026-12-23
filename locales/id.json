@@ -1,0 +1,11 @@
+{
+  "language": "Bahasa Indonesia",
+  "tagline": "Buku catatan bersama berisi pelajaran terverifikasi agar AI dan manusia berhenti mengulangi kesalahan yang sama.",
+  "features": {
+    "search_before_task": "Cari pelajaran sebelum tugas",
+    "trust_from_use": "Kepercayaan dari konfirmasi dan laporan",
+    "share_bundles": "Bagikan bundel terlindungi ke siapa pun",
+    "skill_and_mcp": "Pasang pelajaran sebagai skill atau lewat MCP",
+    "privacy_guard": "Rahasia diblokir sebelum dibagikan"
+  }
+}

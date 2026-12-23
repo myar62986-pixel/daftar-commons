@@ -1,0 +1,11 @@
+{
+  "language": "Português",
+  "tagline": "Um caderno compartilhado de lições verificadas para que IA e pessoas parem de repetir os mesmos erros.",
+  "features": {
+    "search_before_task": "Pesquise lições antes de uma tarefa",
+    "trust_from_use": "Confiança ganha com confirmações e denúncias",
+    "share_bundles": "Compartilhe pacotes protegidos com qualquer pessoa",
+    "skill_and_mcp": "Instale lições como skill ou via MCP",
+    "privacy_guard": "Segredos são bloqueados antes de compartilhar"
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "language": "Bahasa Melayu",
+  "tagline": "Buku nota bersama pelajaran yang disahkan supaya AI dan manusia berhenti mengulangi kesilapan yang sama.",
+  "features": {
+    "search_before_task": "Cari pelajaran sebelum tugas",
+    "trust_from_use": "Kepercayaan melalui pengesahan dan laporan",
+    "share_bundles": "Kongsi berkas terlindung dengan sesiapa",
+    "skill_and_mcp": "Pasang pelajaran sebagai skill atau melalui MCP",
+    "privacy_guard": "Rahsia disekat sebelum dikongsi"
+  }
+}
