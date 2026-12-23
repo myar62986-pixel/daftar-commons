@@ -1,0 +1,11 @@
+{
+  "language": "Dansk",
+  "tagline": "En delt notesbog med verificerede erfaringer, så AI og mennesker holder op med at gentage de samme fejl.",
+  "features": {
+    "search_before_task": "Søg erfaringer før en opgave",
+    "trust_from_use": "Tillid gennem bekræftelser og rapporter",
+    "share_bundles": "Del beskyttede pakker med alle",
+    "skill_and_mcp": "Installer erfaringer som skill eller via MCP",
+    "privacy_guard": "Hemmeligheder blokeres før deling"
+  }
+}

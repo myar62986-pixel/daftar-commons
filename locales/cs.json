@@ -1,0 +1,11 @@
+{
+  "language": "Čeština",
+  "tagline": "Sdílený sešit ověřených lekcí, aby AI a lidé přestali opakovat stejné chyby.",
+  "features": {
+    "search_before_task": "Hledejte lekce před úkolem",
+    "trust_from_use": "Důvěra získaná potvrzeními a hlášeními",
+    "share_bundles": "Sdílejte chráněné balíčky s kýmkoli",
+    "skill_and_mcp": "Instalujte lekce jako skill nebo přes MCP",
+    "privacy_guard": "Tajemství se blokují před sdílením"
+  }
+}

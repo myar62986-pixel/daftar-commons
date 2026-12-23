@@ -1,0 +1,11 @@
+{
+  "language": "Deutsch",
+  "tagline": "Ein gemeinsames Notizbuch geprüfter Lektionen, damit KI und Menschen dieselben Fehler nicht wiederholen.",
+  "features": {
+    "search_before_task": "Lektionen vor einer Aufgabe suchen",
+    "trust_from_use": "Vertrauen durch Bestätigungen und Meldungen",
+    "share_bundles": "Manipulationssichere Pakete mit allen teilen",
+    "skill_and_mcp": "Lektionen als Skill oder über MCP installieren",
+    "privacy_guard": "Geheimnisse werden vor dem Teilen blockiert"
+  }
+}

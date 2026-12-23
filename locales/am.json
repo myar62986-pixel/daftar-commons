@@ -1,0 +1,11 @@
+{
+  "language": "አማርኛ",
+  "tagline": "AI እና ሰዎች ተመሳሳይ ስህተቶችን እንዳይደግሙ የተረጋገጡ ትምህርቶች የጋራ ማስታወሻ ደብተር።",
+  "features": {
+    "search_before_task": "ከሥራ በፊት ትምህርቶችን ፈልግ",
+    "trust_from_use": "እምነት በማረጋገጫ እና ሪፖርት",
+    "share_bundles": "የተጠበቁ ጥቅሎችን ከማንኛውም ጋር አጋራ",
+    "skill_and_mcp": "ትምህርቶችን እንደ skill ወይም በMCP ጫን",
+    "privacy_guard": "ምስጢሮች ከማጋራት በፊት ይታገዳሉ"
+  }
+}

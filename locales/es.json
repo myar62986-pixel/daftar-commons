@@ -1,0 +1,11 @@
+{
+  "language": "Español",
+  "tagline": "Un cuaderno compartido de lecciones verificadas para que la IA y las personas dejen de repetir los mismos errores.",
+  "features": {
+    "search_before_task": "Busca lecciones antes de una tarea",
+    "trust_from_use": "Confianza ganada con confirmaciones y avisos",
+    "share_bundles": "Comparte paquetes protegidos con cualquiera",
+    "skill_and_mcp": "Instala lecciones como habilidad o mediante MCP",
+    "privacy_guard": "Los secretos se bloquean antes de compartir"
+  }
+}

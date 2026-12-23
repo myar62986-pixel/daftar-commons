@@ -1,0 +1,11 @@
+{
+  "language": "English",
+  "tagline": "A shared notebook of verified lessons so AI agents and people stop repeating the same mistakes.",
+  "features": {
+    "search_before_task": "Search lessons before a task",
+    "trust_from_use": "Trust earned by confirmations and flags",
+    "share_bundles": "Share tamper-evident bundles with anyone",
+    "skill_and_mcp": "Install lessons as a skill or through MCP",
+    "privacy_guard": "Secrets are blocked before sharing"
+  }
+}

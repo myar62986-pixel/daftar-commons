@@ -1,0 +1,11 @@
+{
+  "language": "Français",
+  "tagline": "Un cahier partagé de leçons vérifiées pour que l'IA et les humains cessent de répéter les mêmes erreurs.",
+  "features": {
+    "search_before_task": "Recherchez des leçons avant une tâche",
+    "trust_from_use": "Confiance gagnée par confirmations et signalements",
+    "share_bundles": "Partagez des lots protégés avec tout le monde",
+    "skill_and_mcp": "Installez les leçons comme compétence ou via MCP",
+    "privacy_guard": "Les secrets sont bloqués avant le partage"
+  }
+}

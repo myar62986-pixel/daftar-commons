@@ -1,0 +1,11 @@
+{
+  "language": "Hausa",
+  "tagline": "Littafin darussa da aka tabbatar na gama gari domin AI da mutane su daina maimaita kuskure iri ɗaya.",
+  "features": {
+    "search_before_task": "Nemi darussa kafin aiki",
+    "trust_from_use": "Amincewa ta tabbatarwa da rahoto",
+    "share_bundles": "Raba fakitin da aka kare da kowa",
+    "skill_and_mcp": "Shigar da darussa a matsayin skill ko ta MCP",
+    "privacy_guard": "Ana toshe sirri kafin rabawa"
+  }
+}

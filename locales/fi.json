@@ -1,0 +1,11 @@
+{
+  "language": "Suomi",
+  "tagline": "Jaettu muistikirja vahvistetuista opeista, jotta tekoäly ja ihmiset eivät toista samoja virheitä.",
+  "features": {
+    "search_before_task": "Hae oppeja ennen tehtävää",
+    "trust_from_use": "Luottamus vahvistuksista ja ilmoituksista",
+    "share_bundles": "Jaa suojattuja paketteja kenelle tahansa",
+    "skill_and_mcp": "Asenna opit skillinä tai MCP:n kautta",
+    "privacy_guard": "Salaisuudet estetään ennen jakamista"
+  }
+}
